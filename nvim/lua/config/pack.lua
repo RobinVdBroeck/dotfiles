@@ -36,8 +36,6 @@ local specs = {
   { src = 'https://github.com/lukas-reineke/indent-blankline.nvim', version = vim.version.range '^3.0.0' },
 
   -- Completion
-  { src = 'https://github.com/zbirenbaum/copilot.lua', version = vim.version.range '^2.0.0' },
-  { src = 'https://github.com/fang2hou/blink-copilot', version = vim.version.range '^1.4.0' },
   { src = 'https://github.com/saghen/blink.cmp', version = vim.version.range '^1.10.0' },
 
   -- Formatting
